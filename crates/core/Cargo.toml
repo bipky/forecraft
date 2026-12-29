@@ -1,0 +1,10 @@
+[package]
+name = "forecraft-core"
+description = "Pure logic: money, sales estimation, forecasts, verdicts. No I/O."
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]

@@ -1,0 +1,10 @@
+[package]
+name = "forecraft"
+description = "Command-line tool: collect, report, backtest."
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]

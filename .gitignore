@@ -1,0 +1,14 @@
+/target
+
+.env
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+/data/
+/snapshots/
+
+CLAUDE.local.md
