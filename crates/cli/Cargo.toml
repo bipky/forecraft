@@ -3,6 +3,7 @@ name = "forecraft"
 description = "Command-line tool: collect, report, backtest."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [lints]
 workspace = true

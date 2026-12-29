@@ -3,6 +3,7 @@ name = "forecraft-store"
 description = "SQLite storage and migrations. All SQL is here."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [lints]
 workspace = true
